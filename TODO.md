@@ -93,3 +93,14 @@ Completed
     + E.g. `cat file1.csv | csvfind -inverted -levenstein -stop-words="the:a:of" -col=1 "This Red Book of West March"`
     + E.g. `cat file1.csv | csvfind -contains -col=1 "Red Book"`
 + [x] csvjoin should have option for fuzzy match on columns (e.g. comparing titles)
+
+## GitHub
+
+- [ ] issue #29 Add codemeta2pyproject?
+      Based on https://github.com/caltechlibrary/caltechdata_api/blob/main/.github/scripts/codemeta_to_pyproject.py?
+- [ ] issue #30 Update codemeta version to 4 when that is available
+      The version supported by codemeta2cff is a bit stale, need to make sure we track the latest upcominig release.
+- [ ] issue #31 a unified dt command
+      It would be nice to have a single `dt` command that uses a sub command structure similar to the `go` command for specific transformations. Pandoc does this really nicely for handling transformations and a `dt codemeta` command could work similarly with the various to/from transformations needed.
+
+      If the unified dt command works out, then it would be nice to have the installer take an option to only install the dt command itself, alaises or another mechanism could be used to synthesize the individual commands distributed through datatools v1.x.
