@@ -36,6 +36,7 @@ Next
 + [ ] csvrows would output a range of rows (e.g. [2:] would be all rows but the first row)
 + [ ] csv utilities should support integer ranges notation for columns and rows references, E.g. "1,3:4,7,10:" or all
 - [ ] Determine if having a unified cli that supports the individual cli as sub commands would result in a smaller binary than shipping individual binaries for each transformation (example csv2json, json2csv, etc).
+- [ ] I would like a tool (or verb phrase) that will convert JSON, JSONL to S-expressions and one to go in the reverse direction.
 
 Someday, Maybe
 --------------
