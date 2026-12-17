@@ -4,6 +4,8 @@ Action Items
 
 - [ ] Drop the 32-bit Raspberry Pi build (`Linux-armv7l`, `GOARM=7`) from the Makefile and any release check the next time this module is worked on (workspace DR-0018, proposed 2026-10-26). 64-bit Raspberry Pi OS stays covered by `Linux-aarch64`. Already-published releases are left as they are.
 
+- [ ] **Before the next release:** bring the existing command-line programs in line with the workspace exit-code standard (CODING.md "Exit Codes for Command-Line Tools", workspace DR-0014): 0 ok, 1 negative answer, 2 usage, 65 bad data, 66 missing input, 73 cannot create, 74 I/O, 77 permission, 70 internal. Today they exit 1 for every error (see `cmd/json2toml`, `cmd/yaml2json`). Each program also needs an EXIT STATUS section in its man page and a test per class it can produce. The new `json2s_expr` / `s_expr2json` follow the standard from the start (plans/json_s_expr_conversion.md) and are the pattern to copy, including the single error-to-code function.
+
 Bug
 ---
 
